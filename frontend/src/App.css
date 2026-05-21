@@ -1,0 +1,29 @@
+@tailwind base;
+/* stylelint-disable at-rule-no-unknown */
+@tailwind components;
+@tailwind utilities;
+/* stylelint-enable at-rule-no-unknown */
+
+:root {
+  --color-primary: #0F6E56;
+  --color-primary-light: #E1F5EE;
+  --color-surface: #F8FAFC;
+  --color-surface-raised: #FFFFFF;
+  --color-border: #E5E7EB;
+  --color-text-primary: #111827;
+  --color-text-secondary: #6B7280;
+  --color-text-muted: #9CA3AF;
+  --color-stage-new: #DBEAFE;
+  --color-stage-progress: #FEF9C3;
+  --color-stage-review: #EDE9FE;
+  --color-stage-done: #DCFCE7;
+  --color-priority-high: #EF4444;
+  --color-priority-medium: #F59E0B;
+  --color-priority-low: #9CA3AF;
+  --color-message-out: #CCFBF1;
+  --color-message-in: #F3F4F6;
+  --color-suggestion: #FFFBEB;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Inter', system-ui, sans-serif; background: var(--color-surface); color: var(--color-text-primary); }
